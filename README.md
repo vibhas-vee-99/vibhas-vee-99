@@ -1,29 +1,67 @@
-# Hi 👋, I'm Vibhas Kumar
+# Vibhas Kumar
 
-### Backend Developer
+I'm a backend developer who likes making the inner workings of software visible.  
+I built Singularity in C++ so you can ask a question and see which passage led to the answer.  
+In NodeFlow-AI, you can follow a piece of data from one step of a workflow to the next.  
+I also build things for the fun of seeing them work, like turning a live camera feed into ASCII art.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=vibhas-vee-99&label=Profile views&color=0e75b6&style=flat" alt="vibhas-vee-99" /> </p>
+<a href="https://vibhaskumar.vercel.app/" title="Portfolio"><img src="assets/social/globe.svg" width="44" height="44" align="center" alt="Portfolio" /></a>  <a href="https://www.linkedin.com/in/vibhas-kumar-94922741a/" title="LinkedIn"><img src="assets/social/linkedin.svg" width="44" height="44" align="center" alt="LinkedIn" /></a>  <a href="https://github.com/vibhas-vee-99" title="GitHub"><img src="assets/social/github.svg" width="44" height="44" align="center" alt="GitHub" /></a>  <a href="https://www.instagram.com/vibhas._.k/" title="Instagram"><img src="assets/social/instagram.svg" width="44" height="44" align="center" alt="Instagram" /></a>  <a href="https://x.com/thevibhas" title="Twitter / X"><img src="assets/social/x.svg" width="44" height="44" align="center" alt="Twitter / X" /></a>  <a href="https://leetcode.com/u/DemogorgonEatingArrays/" title="LeetCode"><img src="assets/social/leetcode.svg" width="44" height="44" align="center" alt="LeetCode" /></a>  <a href="mailto:vibhas.kr.45@gmail.com" title="Email"><img src="assets/social/mail.svg" width="44" height="44" align="center" alt="Email" /></a>
 
-- 🔭 I'm currently working on **a MERN LMS project with aws **
+## Projects
 
-- 🤝 I'm looking for help with **learning system design**
+- [Singularity](https://github.com/vibhas-vee-99/Singularity) — Search local documents by meaning and trace answers back to the passages they came from.
+- [Binary-Visuals](https://github.com/vibhas-vee-99/Binary-Visuals) — Turn photos, videos, or a live camera feed into ASCII art in the browser.
+- [NodeFlow-AI](https://github.com/vibhas-vee-99/NodeFlow-AI) — Connect AI, HTTP, and data-processing steps on a visual workflow canvas.
+- [Sens-AI](https://github.com/vibhas-vee-99/Sens-AI) — A career toolkit for resumes, cover letters, assessments, and industry insights.
+- [Vee-Gaming-Zone](https://github.com/vibhas-vee-99/Vee-Gaming-Zone) — Play Snakes & Ladders, Ludo, and timed chess in the browser.
+- [Vibhas-Portfolio](https://github.com/vibhas-vee-99/Vibhas-Portfolio) — My personal website brings together selected projects and ways to reach me.
 
-- 💬 Ask me about **React , Node JS , MERN stack**
+## Tech stack
 
-- 📫 How to reach me **vibhas.kr.45@gmail.com**
+**Languages**
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/vibhas-vee-99" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="vibhas-vee-99" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/vibhas-kumar-94922741a/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/vibhas-kumar-94922741a/" height="30" width="40" /></a>
-</p>
+<a href="https://en.cppreference.com/w/c" title="C"><img src="assets/icons/c.svg" width="40" height="40" align="center" alt="C" /></a> 
+<a href="https://en.cppreference.com/w/cpp" title="C++"><img src="assets/icons/cpp.svg" width="40" height="40" align="center" alt="C++" /></a> 
+<a href="https://dev.java/learn/" title="Java"><img src="assets/icons/java.svg" width="40" height="40" align="center" alt="Java" /></a> 
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="assets/icons/js.svg" width="40" height="40" align="center" alt="JavaScript" /></a> 
+<a href="https://www.typescriptlang.org/docs/" title="TypeScript"><img src="assets/icons/ts.svg" width="40" height="40" align="center" alt="TypeScript" /></a> 
+<a href="https://docs.python.org/3/" title="Python"><img src="assets/icons/py.svg" width="40" height="40" align="center" alt="Python" /></a>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/aws" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=aws" alt="aws" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/c" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/docker" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=docker" alt="docker" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/express" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=express" alt="express" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/java" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=java" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/jupyter" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/kafka" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=kafka" alt="kafka" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/kubernetes" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=kubernetes" alt="kubernetes" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mongodb" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postman" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postman" alt="postman" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tailwind" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tailwind" alt="tailwind" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/typescript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=ts" alt="typescript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/vuejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=vue" alt="vuejs" width="40" height="40"/> </a></p>
+**Interfaces**
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=vibhas-vee-99&show_icons=true&locale=en&layout=compact" alt="vibhas-vee-99" /></p>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="assets/icons/html.svg" width="40" height="40" align="center" alt="HTML5" /></a> 
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="assets/icons/css.svg" width="40" height="40" align="center" alt="CSS3" /></a> 
+<a href="https://react.dev/learn" title="React"><img src="assets/icons/react.svg" width="40" height="40" align="center" alt="React" /></a> 
+<a href="https://vuejs.org/guide/" title="Vue.js"><img src="assets/icons/vue.svg" width="40" height="40" align="center" alt="Vue.js" /></a> 
+<a href="https://nextjs.org/docs" title="Next.js"><img src="assets/icons/nextjs.svg" width="40" height="40" align="center" alt="Next.js" /></a> 
+<a href="https://tailwindcss.com/docs" title="Tailwind CSS"><img src="assets/icons/tailwind.svg" width="40" height="40" align="center" alt="Tailwind CSS" /></a>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=vibhas-vee-99&show_icons=true&locale=en" alt="vibhas-vee-99" /></p>
+**Services and models**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vibhas-vee-99&" alt="vibhas-vee-99" /></p>
+<a href="https://nodejs.org/docs/latest/api/" title="Node.js"><img src="assets/icons/nodejs.svg" width="40" height="40" align="center" alt="Node.js" /></a> 
+<a href="https://expressjs.com/" title="Express"><img src="assets/icons/express.svg" width="40" height="40" align="center" alt="Express" /></a> 
+<a href="https://kafka.apache.org/documentation/" title="Kafka"><img src="assets/icons/kafka.svg" width="40" height="40" align="center" alt="Kafka" /></a> 
+<a href="https://docs.ollama.com/" title="Ollama"><img src="assets/icons/ollama.svg" width="40" height="40" align="center" alt="Ollama" /></a>
 
+**Databases**
+
+<a href="https://www.postgresql.org/docs/" title="PostgreSQL"><img src="assets/icons/postgres.svg" width="40" height="40" align="center" alt="PostgreSQL" /></a> 
+<a href="https://dev.mysql.com/doc/" title="MySQL"><img src="assets/icons/mysql.svg" width="40" height="40" align="center" alt="MySQL" /></a> 
+<a href="https://www.mongodb.com/docs/" title="MongoDB"><img src="assets/icons/mongodb.svg" width="40" height="40" align="center" alt="MongoDB" /></a> 
+<a href="https://sqlite.org/docs.html" title="SQLite"><img src="assets/icons/sqlite.svg" width="40" height="40" align="center" alt="SQLite" /></a>
+
+**Infrastructure**
+
+<a href="https://docs.aws.amazon.com/" title="AWS"><img src="assets/icons/aws.svg" width="40" height="40" align="center" alt="AWS" /></a> 
+<a href="https://docs.docker.com/" title="Docker"><img src="assets/icons/docker.svg" width="40" height="40" align="center" alt="Docker" /></a> 
+<a href="https://kubernetes.io/docs/" title="Kubernetes"><img src="assets/icons/kubernetes.svg" width="40" height="40" align="center" alt="Kubernetes" /></a>
+
+**Development tools**
+
+<a href="https://git-scm.com/doc" title="Git"><img src="assets/icons/git.svg" width="40" height="40" align="center" alt="Git" /></a> 
+<a href="https://learning.postman.com/docs/" title="Postman"><img src="assets/icons/postman.svg" width="40" height="40" align="center" alt="Postman" /></a> 
+<a href="https://docs.jupyter.org/" title="Jupyter"><img src="assets/icons/jupyter.svg" width="40" height="40" align="center" alt="Jupyter" /></a>
+
+## GitHub activity
+
+[![Contribution totals and streaks for vibhas-vee-99](https://streak-stats.demolab.com/?user=vibhas-vee-99&theme=dark&background=0D1117&ring=5EEAD4&fire=5EEAD4&currStreakLabel=5EEAD4)](https://github.com/vibhas-vee-99?tab=overview)
