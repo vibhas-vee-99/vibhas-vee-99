@@ -12,7 +12,7 @@ I also build things for the fun of seeing them work, like turning a live camera 
 - [Singularity](https://github.com/vibhas-vee-99/Singularity) — Search local documents by meaning and trace answers back to the passages they came from.
 - [Binary-Visuals](https://github.com/vibhas-vee-99/Binary-Visuals) — Turn photos, videos, or a live camera feed into ASCII art in the browser.
 - [NodeFlow-AI](https://github.com/vibhas-vee-99/NodeFlow-AI) — Connect AI, HTTP, and data-processing steps on a visual workflow canvas.
-- [Sens-AI](https://github.com/vibhas-vee-99/Sens-AI) — A career toolkit for resumes, cover letters, assessments, and industry insights.
+- [PrepStack](https://getprepstack.vercel.app) ([source](https://github.com/vibhas-vee-99/Sens-AI)) — A career toolkit for resumes, cover letters, assessments, and industry insights.
 - [Vee-Gaming-Zone](https://github.com/vibhas-vee-99/Vee-Gaming-Zone) — Play Snakes & Ladders, Ludo, and timed chess in the browser.
 - [Vibhas-Portfolio](https://github.com/vibhas-vee-99/Vibhas-Portfolio) — My personal website brings together selected projects and ways to reach me.
 
